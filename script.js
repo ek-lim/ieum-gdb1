@@ -316,6 +316,12 @@ const translations = {
     ja: "室内には除湿機が2台あります。水タンクがいっぱいになったら、下の写真の水タンクを空にしてから戻してください。",
     es: "Hay 2 deshumidificadores en el alojamiento. Si el tanque se llena, vacía el tanque indicado en las fotos y vuelve a colocarlo.",
   },
+  "겨울철이나 건조한 날씨에는 물통이 자주 차지 않을 수 있으며, 이는 정상 작동 상태입니다.": {
+    en: "In winter or in dry weather the water tank may not fill up often. This is normal operation.",
+    zh: "冬季或干燥天气时，水箱可能不会很快装满，这是正常运行状态。",
+    ja: "冬や乾燥した日には水タンクに水がたまりにくいことがありますが、正常な動作です。",
+    es: "En invierno o con clima seco puede que el tanque no se llene con frecuencia; es un funcionamiento normal.",
+  },
   "물통을 비워주세요 / Empty tank": {
     en: "Empty the water tank",
     zh: "请清空水箱",
@@ -619,11 +625,11 @@ const translations = {
     ja: "生ごみ保管のコツ",
     es: "Consejo para guardar restos de comida",
   },
-  "밀폐가 가능한 통에 쓰레기봉투를 씌워두어 채우고 버리셔도 됩니다. 냉동실을 음식 보관용으로 사용하지 않으신다면 여름철 벌레가 꼬이지 않도록 음식물쓰레기 봉투를 냉동실에 보관했다가 모아서 밖으로 배출하셔도 됩니다.": {
-    en: "You may line the sealable bin with a trash bag, fill it, and take it out. If you are not using the freezer to store food, you may keep the food waste bag in the freezer during summer to help prevent insects, then take it outside when ready.",
-    zh: "您可以在可密封垃圾桶内套上垃圾袋，装满后再拿出去丢。如果不把冷冻室用于存放食物，夏季也可以将厨余垃圾袋暂时放入冷冻室，避免招虫，之后集中带到室外投放。",
-    ja: "密閉できる容器にごみ袋をかけて、たまったら出していただいても大丈夫です。冷凍庫を食品保管用として使わない場合は、夏場の虫対策として生ごみ袋を冷凍庫に保管し、まとめて外に出すこともできます。",
-    es: "Puedes colocar la bolsa dentro del contenedor hermético, llenarla y luego sacarla. Si no usas el congelador para guardar comida, en verano también puedes guardar allí la bolsa de restos de comida para evitar insectos y sacarla cuando se acumule.",
+  "밀폐가 가능한 통에 쓰레기봉투를 씌워두어 채우고 버리셔도 됩니다. 냉동실을 음식 보관용으로 사용하지 않으신다면 냄새나 벌레가 생기지 않도록 음식물쓰레기 봉투를 냉동실에 보관했다가 모아서 밖으로 배출하셔도 됩니다.": {
+    en: "You may line the sealable bin with a trash bag, fill it, and take it out. If you are not using the freezer to store food, you may keep the food waste bag in the freezer to help prevent smells and insects, then take it outside when ready.",
+    zh: "您可以在可密封垃圾桶内套上垃圾袋，装满后再拿出去丢。如果不把冷冻室用于存放食物，也可以将厨余垃圾袋暂时放入冷冻室，避免产生异味和招虫，之后集中带到室外投放。",
+    ja: "密閉できる容器にごみ袋をかけて、たまったら出していただいても大丈夫です。冷凍庫を食品保管用として使わない場合は、においや虫を防ぐため生ごみ袋を冷凍庫に保管し、まとめて外に出すこともできます。",
+    es: "Puedes colocar la bolsa dentro del contenedor hermético, llenarla y luego sacarla. Si no usas el congelador para guardar comida, también puedes guardar allí la bolsa de restos de comida para evitar olores e insectos y sacarla cuando se acumule.",
   },
   "쓰레기 배출 장소 / Trash disposal area": {
     en: "Trash disposal area",
