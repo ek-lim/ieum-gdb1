@@ -477,6 +477,13 @@ code {
   border-radius: 8px;
 }
 
+.photo-frame {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  line-height: 0;
+}
+
 .annotated-photo img {
   display: block;
   width: 100%;
