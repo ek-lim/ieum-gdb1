@@ -595,17 +595,29 @@ const translations = {
     ja: "韓国では、リサイクル可能な紙、プラスチック(PET)、缶、ガラスなどは指定袋なしで出せます。一般ごみと生ごみは、それぞれ指定ごみ袋をご利用ください。",
     es: "En Corea, el papel, plástico (PET), latas y vidrio reciclables pueden sacarse sin una bolsa especial. Para basura general y restos de comida, usa las bolsas oficiales correspondientes.",
   },
-  "쓰레기 배출 장소": {
-    en: "Trash Disposal Area",
-    zh: "垃圾投放地点",
-    ja: "ごみ出し場所",
-    es: "Lugar para sacar la basura",
+  "기본 배출 안내": {
+    en: "Standard Disposal",
+    zh: "基本投放说明",
+    ja: "通常のごみ出しについて",
+    es: "Cómo deshacerse de la basura",
   },
-  "쓰레기는 건물 주차부지 옆, 아래 사진의 장소에 배출할 수 있습니다.": {
-    en: "Trash can be placed next to the building parking area, at the spot shown in the photo below.",
-    zh: "垃圾可投放在建筑停车区域旁、下方照片所示的位置。",
-    ja: "ごみは建物の駐車スペース横、下の写真の場所に出せます。",
-    es: "Puedes dejar la basura junto al área de estacionamiento del edificio, en el lugar que se muestra en la foto.",
+  "기본적으로 쓰레기를 밖으로 직접 내놓으실 필요는 없습니다. 실내에서 일반·음식물·재활용 쓰레기만 잘 분리해 두시면 체크아웃 후 호스트가 정리합니다.": {
+    en: "You do not need to take the trash outside yourself. Simply sort general, food, and recyclable waste indoors, and the host will take care of it after check-out.",
+    zh: "您无需将垃圾拿到室外。只需在室内把一般垃圾、厨余垃圾和可回收垃圾分类放好，退房后房东会处理。",
+    ja: "ごみを外に出す必要はありません。室内で一般ごみ・生ごみ・リサイクルごみを分別しておいていただければ、チェックアウト後にホストが処理します。",
+    es: "No necesitas sacar la basura afuera. Solo separa la basura general, los restos de comida y el reciclaje dentro del alojamiento, y el anfitrión se encargará de ello tras el check-out.",
+  },
+  "장박 등 중간 배출 안내": {
+    en: "Taking Out Trash During a Longer Stay",
+    zh: "长住期间中间投放说明",
+    ja: "長期滞在中のごみ出しについて",
+    es: "Sacar la basura durante una estancia larga",
+  },
+  "장박 등으로 숙박 중 직접 쓰레기 배출이 필요하실 때는 종량제 봉투에 담아 아래 사진에 표시된 건물 입구 앞(집 앞) 위치에 배출해 주세요.": {
+    en: "If you need to take out trash yourself during a longer stay, please put it in official paid bags and place it in the spot marked in the photo below, in front of the building entrance.",
+    zh: "长住等住宿期间如需自行投放垃圾，请装入专用收费垃圾袋，放在下方照片所示建筑入口前（门前）的位置。",
+    ja: "長期滞在などで滞在中にご自身でごみを出す必要がある場合は、指定ごみ袋に入れて、下の写真で示した建物入口前（玄関前）の場所に出してください。",
+    es: "Si durante una estancia larga necesitas sacar la basura tú mismo, ponla en bolsas oficiales y déjala en el lugar señalado en la foto, frente a la entrada del edificio.",
   },
   "종량제 봉투 위치": {
     en: "Paid Trash Bag Locations",
@@ -631,32 +643,17 @@ const translations = {
     ja: "密閉できる容器にごみ袋をかけて、たまったら出していただいても大丈夫です。冷凍庫を食品保管用として使わない場合は、においや虫を防ぐため生ごみ袋を冷凍庫に保管し、まとめて外に出すこともできます。",
     es: "Puedes colocar la bolsa dentro del contenedor hermético, llenarla y luego sacarla. Si no usas el congelador para guardar comida, también puedes guardar allí la bolsa de restos de comida para evitar olores e insectos y sacarla cuando se acumule.",
   },
-  "쓰레기 배출 장소 / Trash disposal area": {
-    en: "Trash disposal area",
-    zh: "垃圾投放地点",
-    ja: "ごみ出し場所",
-    es: "Lugar para sacar la basura / Trash disposal area",
+  "장박 시 배출 위치 / Long-stay disposal area": {
+    en: "Long-stay disposal area",
+    zh: "长住期间投放位置",
+    ja: "長期滞在時のごみ出し場所",
+    es: "Lugar para estancias largas",
   },
-  "건물 주차부지 옆, 사진에 표시된 공간에 분리수거와 종량제 봉투를 배출해주세요.": {
-    en: "Please place recyclables and paid trash bags in the marked area next to the building parking space.",
-    zh: "请将可回收垃圾和收费垃圾袋投放到建筑停车区域旁照片标示的位置。",
-    ja: "建物の駐車スペース横、写真で示した場所にリサイクルごみと指定ごみ袋を出してください。",
-    es: "Por favor deja el reciclaje y las bolsas oficiales en el espacio señalado en la foto, junto al área de estacionamiento del edificio.",
-  },
-  "장박 손님 배출 안내": {
-    en: "For Longer Stays",
-    zh: "长住客人垃圾投放说明",
-    ja: "長期滞在のお客様へ",
-  },
-  "직접 쓰레기 배출이 필요하신 경우 일반쓰레기와 음식물쓰레기를 배출하기 위한 종량제 봉투를 별도 문의해주세요. 재활용쓰레기와 종량제봉투에 담긴 일반쓰레기 및 음식물쓰레기는 1층 '담아내다덮밥' 옆 공간에 배출합니다.": {
-    en: "If you need to take out trash during a longer stay, please ask separately for official bags for general and food waste. Recyclables and bagged general/food waste can be placed in the area next to 'Damanaeda Deopbap' on the 1st floor.",
-    zh: "如长住期间需要自行丢垃圾，请另行咨询用于一般垃圾和厨余垃圾的专用垃圾袋。可回收垃圾以及装入专用袋的一般垃圾、厨余垃圾，请投放至1楼“담아내다덮밥”旁边区域。",
-    ja: "長期滞在中にご自身でごみ出しが必要な場合は、一般ごみ・生ごみ用の指定ごみ袋について別途お問い合わせください。リサイクルごみと指定袋に入れた一般ごみ・生ごみは、1階「담아내다덮밥」横のスペースに出します。",
-  },
-  "직접 쓰레기 배출이 필요하신 경우 일반쓰레기와 음식물쓰레기를 배출하기 위한 종량제 봉투를 별도 문의해주세요. 재활용쓰레기와 종량제봉투에 담긴 일반쓰레기 및 음식물쓰레기는 건물 입구 왼쪽에 배출합니다.": {
-    en: "If you need to take out trash during a longer stay, please ask separately for official bags for general and food waste. Recyclables and bagged general/food waste should be placed on the left side of the building entrance.",
-    zh: "如长住期间需要自行丢垃圾，请另行咨询用于一般垃圾和厨余垃圾的专用垃圾袋。可回收垃圾以及装入专用袋的一般垃圾、厨余垃圾，请投放至建筑入口左侧。",
-    ja: "長期滞在中にご自身でごみ出しが必要な場合は、一般ごみ・生ごみ用の指定ごみ袋について別途お問い合わせください。リサイクルごみと指定袋に入れた一般ごみ・生ごみは、建物入口の左側に出してください。",
+  "장박 등 숙박 중 배출이 필요할 때는 사진에 표시된 건물 입구 앞(집 앞) 공간에 놓아주세요.": {
+    en: "If you need to take out trash during your stay, such as on a longer stay, please place it in the area marked in the photo, in front of the building entrance.",
+    zh: "长住等住宿期间如需投放垃圾，请放在照片中标示的建筑入口前（门前）位置。",
+    ja: "長期滞在などで滞在中にごみ出しが必要な場合は、写真で示した建物入口前（玄関前）の場所に置いてください。",
+    es: "Si necesitas sacar la basura durante tu estancia, por ejemplo en una estancia larga, déjala en el espacio señalado en la foto, frente a la entrada del edificio.",
   },
   "🧯 비상·안전": {
     en: "🧯 Emergency & Safety",
