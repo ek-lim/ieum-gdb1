@@ -785,6 +785,24 @@ const translations = {
     ja: "☕ 周辺施設",
     es: "☕ Servicios cercanos",
   },
+  "🛵 배달 주문 안내": {
+    en: "🛵 Ordering Delivery",
+    zh: "🛵 外卖订餐须知",
+    ja: "🛵 デリバリーのご注文について",
+    es: "🛵 Cómo pedir comida a domicilio",
+  },
+  "상세 주소에 반드시 '지하 1층(B1)'까지 입력해 주세요. (예: 서울 강동구 풍성로41길 73, 지하 1층)": {
+    en: "Please include “B1 (basement 1)” in the detailed address. (e.g., 73 Pungseong-ro 41-gil, Gangdong-gu, Seoul, B1)",
+    zh: "请在详细地址中务必写明“地下一层(B1)”。（例：首尔江东区丰成路41街 73，地下一层）",
+    ja: "住所には必ず「地下1階（B1）」までご記入ください。（例：ソウル江東区豊成路41ギル73、地下1階）",
+    es: "Incluye siempre el piso en la dirección: “sótano 1 (B1)”. (Ej.: 73 Pungseong-ro 41-gil, Gangdong-gu, Seúl, sótano 1)",
+  },
+  "요청사항에 '문 앞에 놔주세요'를 꼭 선택·기재해 주세요. 해외 번호로 주문할 경우 기사님과 통화가 연결되지 않아 음식이 전달되지 못한 사례가 있어 미리 안내드려요.": {
+    en: "Please make sure to select or write “Please leave it at the door” in the delivery request. We mention this in advance because there have been cases where the food could not be delivered when the rider could not reach an overseas phone number.",
+    zh: "请在备注（请求事项）中务必选择或填写“请放在门口”。此前曾出现海外号码无法接通、餐点未能送达的情况，特此提前告知。",
+    ja: "ご希望事項に「ドアの前に置いてください」を必ず選択・記入してください。海外の電話番号では配達員と連絡がつかず、お届けできなかった例があるため、あらかじめご案内します。",
+    es: "Marca o escribe siempre «Déjalo en la puerta» en las indicaciones del pedido. Te lo contamos por adelantado porque ha habido casos en los que la comida no llegó al no poder comunicarse el repartidor con un número extranjero.",
+  },
   "성내전통시장": {
     en: "Seongnae Traditional Market",
     zh: "城内传统市场",
@@ -851,11 +869,11 @@ const translations = {
     ja: "同じ建物の1階、キムチチゲ",
     es: "1er piso del mismo edificio, estofado de kimchi",
   },
-  "담아내다덮밥": {
-    en: "Damanaeda Deopbap",
-    zh: "Damanaeda Deopbap",
-    ja: "Damanaeda Deopbap",
-    es: "Damanaeda Deopbap",
+  "복희주방": {
+    en: "Bokhui Jubang",
+    zh: "Bokhui Jubang",
+    ja: "Bokhui Jubang",
+    es: "Bokhui Jubang",
   },
   "같은 건물 1층, 덮밥": {
     en: "1st floor of the same building, rice bowls",

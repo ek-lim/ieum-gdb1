@@ -442,6 +442,36 @@ code {
   gap: 10px;
 }
 
+.delivery-box {
+  margin: 0 0 16px;
+  padding: 16px;
+  background: #fdf6ea;
+  border: 1px solid #e7d6ba;
+  border-radius: 10px;
+  color: #4d3b2a;
+}
+
+.content .delivery-box h2 {
+  margin: 0 0 8px;
+  color: var(--brand-dark);
+  font-size: 16px;
+}
+
+.delivery-box ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.delivery-box li + li {
+  margin-top: 6px;
+}
+
+.delivery-box li {
+  word-break: keep-all;
+}
+
 .place-list a {
   display: grid;
   gap: 2px;
